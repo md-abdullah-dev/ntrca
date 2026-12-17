@@ -1,358 +1,822 @@
 <!DOCTYPE html>
-<html lang="bn">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>NTRCA কুইজ — ১০,০০০ চাকরির পরীক্ষার MCQ | MD ABDULLAH</title>
-<meta name="description" content="শিক্ষক নিবন্ধনসহ বিগত চাকরির পরীক্ষার ১০,০০০ আসল MCQ — বাংলা, ইংরেজি, গণিত, সাধারণ জ্ঞান। প্রতিটির বড় বাংলা ব্যাখ্যাসহ। বিষয় ও টপিক ধরে প্র্যাকটিস, মডেল টেস্ট দাও!">
-<meta name="theme-color" content="#302b63">
+<html lang="bn"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>NTRCA কুইজ — ১০,০০০ চাকরির পরীক্ষার MCQ</title>
+<meta name="description" content="শিক্ষক নিবন্ধনসহ বিগত চাকরির পরীক্ষার ১০,০০০ আসল MCQ — বাংলা, ইংরেজি, গণিত, সাধারণ জ্ঞান। প্রতিটির বড় বাংলা ব্যাখ্যাসহ। বিষয় ও টপিক ধরে মুখস্থ করো, মডেল টেস্ট দাও!">
+<meta name="theme-color" content="#7c3aed">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Baloo+Da+2:wght@600;700;800&family=Noto+Sans+Bengali:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;min-height:100vh;color:#fff;overflow-x:hidden;
+ background:#070b1d}
+.aurora{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.aurora::before,.aurora::after{content:"";position:absolute;width:75vmax;height:75vmax;border-radius:50%;filter:blur(90px);opacity:.5}
+.aurora::before{background:radial-gradient(circle,#7c3aed,transparent 65%);top:-28vmax;left:-18vmax;animation:drift 16s ease-in-out infinite alternate}
+.aurora::after{background:radial-gradient(circle,#db2777,transparent 65%);bottom:-30vmax;right:-16vmax;animation:drift 20s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(9vmax,6vmax) scale(1.15)}}
+.wrap{position:relative;z-index:1;max-width:920px;margin:0 auto;padding:16px 12px 40px}
+.hero{text-align:center;border-radius:28px;padding:28px 16px 22px;margin-bottom:14px;position:relative;overflow:hidden;
+ background:linear-gradient(150deg,rgba(30,27,75,.92),rgba(76,29,149,.9) 55%,rgba(131,24,67,.9));
+ border:1px solid rgba(245,214,123,.5);box-shadow:0 26px 56px rgba(0,0,0,.65)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+ background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.14) 48%,transparent 62%);
+ animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(-120%)}55%,100%{transform:translateX(120%)}}
+.prembadge{display:inline-block;letter-spacing:3px;font-size:11px;font-weight:800;color:#1c1607;
+ background:linear-gradient(95deg,#b8860b,#f9e7b2,#d4af37);padding:5px 15px 5px 18px;border-radius:999px;margin-bottom:8px}
+.hero h1{font-family:"Baloo Da 2",sans-serif;font-size:clamp(29px,7vw,46px);line-height:1.25;
+ background:linear-gradient(95deg,#fff,#e9d5ff 42%,#f5d67b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:15.5px;opacity:.95}
+.pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:13px}
+.pill{background:rgba(255,255,255,.12);border:1px solid rgba(245,214,123,.5);border-radius:999px;padding:6px 14px;
+ font-family:"Noto Sans Bengali",sans-serif;font-weight:800;font-variant-numeric:tabular-nums;font-size:14px}
+.card{background:linear-gradient(165deg,rgba(255,255,255,.10),rgba(255,255,255,.03));backdrop-filter:blur(16px);
+ border:1px solid rgba(196,181,253,.42);border-radius:22px;padding:14px;margin-bottom:11px;box-shadow:0 24px 50px rgba(0,0,0,.6)}
+.card h2{font-family:"Baloo Da 2",sans-serif;font-size:19px;margin-bottom:10px}
+.modes{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+
+.mode{border:1.5px solid rgba(196,181,253,.45);background:rgba(255,255,255,.06);color:#fff;border-radius:19px;
+ padding:11px 4px;cursor:pointer;font-family:inherit;text-align:center;transition:all .18s}
+.mode:hover{transform:translateY(-3px);background:rgba(196,181,253,.16)}
+.mode.on{border-color:#f5d67b;background:linear-gradient(160deg,rgba(212,175,55,.3),rgba(124,58,237,.3));
+ box-shadow:0 14px 32px rgba(212,175,55,.3)}
+.mode .emo{font-size:23px;display:block;margin-bottom:3px}
+.mode b{font-size:13.5px;display:block;line-height:1.3}
+.mode small{opacity:.85;font-size:10.5px;line-height:1.35;display:block;margin-top:2px}
+.chgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;max-height:42vh;overflow:auto;padding:3px}
+@media(min-width:680px){.chgrid{grid-template-columns:repeat(4,1fr)}}
+.chcard{border:1.5px solid rgba(196,181,253,.4);background:rgba(255,255,255,.06);color:#fff;border-radius:16px;
+ padding:9px 10px;cursor:pointer;font-family:inherit;text-align:left;transition:all .16s;position:relative}
+.chcard:hover{transform:translateY(-2px);background:rgba(196,181,253,.15)}
+.chcard.on{border-color:#f5d67b;background:linear-gradient(160deg,rgba(212,175,55,.28),rgba(124,58,237,.28))}
+.chcard .no{font-family:"Noto Sans Bengali",sans-serif;font-weight:900;color:#f5d67b;font-size:13px}
+.chcard .nm{font-weight:700;font-size:13.5px;line-height:1.4;display:block;margin:2px 0}
+.chcard .ct{font-size:11.5px;opacity:.85;font-family:"Noto Sans Bengali",sans-serif;font-weight:700}
+.chcard .bar{height:6px;border-radius:99px;background:rgba(255,255,255,.14);margin-top:8px;overflow:hidden}
+.chcard .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#22c55e,#f5d67b)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid rgba(196,181,253,.5);background:rgba(255,255,255,.07);color:#fff;border-radius:999px;
+ padding:7px 13px;font-size:13.5px;cursor:pointer;font-family:"Noto Sans Bengali",sans-serif;font-weight:800;transition:all .15s}
+.chip:hover{transform:translateY(-2px)}
+.chip.on{background:linear-gradient(95deg,#7c3aed,#db2777);border-color:#f5d67b}
+.btn{width:100%;border:none;border-radius:19px;padding:17px;font-size:19px;font-weight:800;font-family:inherit;cursor:pointer;
+ color:#1c1607;background:linear-gradient(95deg,#b8860b,#f9e7b2,#d4af37);box-shadow:0 18px 40px rgba(212,175,55,.42);
+ animation:pulse 2.2s ease-in-out infinite;transition:all .15s}
+@keyframes pulse{50%{box-shadow:0 18px 48px rgba(212,175,55,.65)}}
+.btn:active{transform:scale(.98)}
+.btn.secondary{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(196,181,253,.5);
+ font-size:15.5px;padding:13px;box-shadow:none;animation:none}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hidden{display:none!important}
+.msg{text-align:center;font-size:15.5px;margin-top:10px;line-height:1.65}
+.topbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.scorebox{background:rgba(255,255,255,.09);border:1px solid rgba(196,181,253,.45);border-radius:13px;padding:7px 14px;
+ font-family:"Noto Sans Bengali",sans-serif;font-weight:800;font-variant-numeric:tabular-nums}
+.progress{height:11px;border-radius:99px;background:rgba(255,255,255,.13);overflow:hidden;margin-bottom:14px}
+.progress i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#7c3aed,#db2777,#f5d67b);
+ transition:width .45s cubic-bezier(.3,1.2,.4,1)}
+.qcard{animation:qin .45s cubic-bezier(.3,1.3,.4,1)}
+@keyframes qin{from{opacity:0;transform:translateX(46px) rotateY(7deg)}to{opacity:1;transform:none}}
+.qtag{display:inline-block;background:rgba(245,214,123,.18);border:1px solid rgba(245,214,123,.55);color:#f9e7b2;
+ border-radius:999px;padding:4px 13px;font-size:13px;font-weight:700;margin-bottom:10px}
+.qtext{font-size:20px;font-weight:700;line-height:1.65;margin-bottom:16px}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border:1.5px solid rgba(196,181,253,.45);
+ background:rgba(255,255,255,.07);color:#fff;border-radius:16px;padding:15px 16px;font-size:17px;font-weight:600;
+ font-family:inherit;cursor:pointer;margin-bottom:10px;transition:all .16s}
+.opt:hover{background:rgba(196,181,253,.18);transform:translateX(5px)}
+.opt .key{flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+ background:linear-gradient(150deg,#7c3aed,#db2777);font-weight:900;font-family:"Noto Sans Bengali",sans-serif}
+.opt.right{background:rgba(34,197,94,.35);border-color:#22c55e}
+.opt.right .key{background:#22c55e}
+.opt.wrong{background:rgba(239,68,68,.35);border-color:#ef4444;animation:shake .42s}
+.opt.wrong .key{background:#ef4444}
+.opt:disabled{cursor:default}
+@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.explbox{display:none;text-align:left;background:rgba(56,189,248,.13);border:1.5px solid rgba(56,189,248,.5);
+ border-radius:15px;padding:13px 15px;margin:0 0 12px;line-height:1.65;font-size:15.5px}
+.explbox.show{display:block;animation:qin .4s ease}
+.explbox b{color:#7dd3fc}
+.feedback{min-height:30px;text-align:center;font-weight:800;font-size:16.5px;margin:6px 0 12px;line-height:1.55}
+.flash{perspective:1200px;cursor:pointer}
+.flashinner{position:relative;min-height:300px;transition:transform .65s cubic-bezier(.3,1.2,.4,1);transform-style:preserve-3d}
+.flash.flipped .flashinner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px;padding:26px 20px;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px}
+.face.front{background:linear-gradient(160deg,rgba(124,58,237,.5),rgba(30,27,75,.85));border:1.5px solid rgba(196,181,253,.6)}
+.face.back{background:linear-gradient(160deg,rgba(22,163,74,.5),rgba(5,46,22,.9));border:1.5px solid rgba(74,222,128,.6);
+ transform:rotateY(180deg)}
+.face .big{font-size:21px;font-weight:700;line-height:1.65}
+.face .ans{font-size:27px;font-weight:900;color:#bbf7d0;font-family:"Baloo Da 2",sans-serif}
+.face small{opacity:.85}
+.resgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.resbox{background:rgba(255,255,255,.08);border:1px solid rgba(196,181,253,.4);border-radius:17px;padding:15px 6px;text-align:center}
+.resbox .n{font-family:"Noto Sans Bengali",sans-serif;font-weight:900;font-size:27px;color:#f5d67b}
+.resbox .l{font-size:13px;opacity:.88}
+.ring{width:158px;height:158px;margin:4px auto;border-radius:50%;display:flex;align-items:center;justify-content:center;
+ font-family:"Noto Sans Bengali",sans-serif;font-weight:900;font-size:36px;color:#f9e7b2}
+.review{max-height:44vh;overflow:auto;text-align:left}
+.revitem{border:1px solid rgba(196,181,253,.35);border-radius:15px;padding:13px 15px;margin-bottom:9px;
+ background:rgba(255,255,255,.05);line-height:1.6;font-size:15px}
+.revitem b{color:#f9e7b2}
+.revitem .ok{color:#4ade80;font-weight:800}
+.revitem .no{color:#f87171;font-weight:800}
+.confetti{position:fixed;top:-14px;z-index:80;pointer-events:none;border-radius:3px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(108vh) rotate(720deg);opacity:.85}}
+footer{text-align:center;opacity:.72;font-size:13px;position:relative;z-index:1}
+@media(max-width:640px){
+ .wrap{padding:10px 7px 28px}.hero{padding:20px 10px 16px;border-radius:22px}
+ .card{padding:13px;border-radius:19px}.qtext{font-size:18.5px}
+ .opt{padding:14px;font-size:16px}.btn{padding:15px;font-size:17px}
+ .scorebox{padding:5px 10px;font-size:13.5px}
+}
+
+/* NTRCA অভিযোজন: বিষয় গ্রিড, পরীক্ষার ট্যাগ, লম্বা ব্যাখ্যার ফ্ল্যাশকার্ড */
+.subjgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;margin-bottom:12px}
+@media(min-width:680px){.subjgrid{grid-template-columns:repeat(4,1fr)}}
+.subjgrid .chcard .nm{font-size:16px}
+.qtag.exam{background:rgba(56,189,248,.16);border-color:rgba(56,189,248,.55);color:#bae6fd;margin-left:6px}
+.face{overflow-y:auto}
+.face.back{justify-content:flex-start}
+#relBtn{margin-bottom:10px}
+</style>
+<link rel="manifest" href="manifest.json">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="NTRCA কুইজ">
-<link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Baloo+Da+2:wght@600;700;800&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-:root{--card:#1d1845;--card2:#26205c;--txt:#f4f2ff;--mut:#b9b3e6;--acc:#ffd166;--grn:#2ee6a8;--red:#ff6b81;--bn:#ff8fab;--en:#4cc9f0;--mt:#ffd166;--gk:#2ee6a8}
-body{font-family:'Hind Siliguri',system-ui,sans-serif;background:linear-gradient(160deg,#0f0c29,#302b63 55%,#24243e);color:var(--txt);min-height:100vh}
-.wrap{max-width:860px;margin:0 auto;padding:16px 14px 60px}
-header{text-align:center;padding:26px 8px 10px}
-.badge{display:inline-block;background:rgba(255,209,102,.15);color:var(--acc);border:1px solid rgba(255,209,102,.45);padding:3px 16px;border-radius:99px;font-weight:700;letter-spacing:2px;font-size:.85rem}
-h1{font-family:'Baloo Da 2',cursive;font-size:2.6rem;line-height:1.15;margin:10px 0 4px;background:linear-gradient(90deg,#ffd166,#ff8fab,#4cc9f0);-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{color:var(--mut);font-size:1.02rem}
-.stats{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px 0 6px}
-.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:14px;padding:8px 14px;font-weight:600;font-size:.95rem}
-.stat b{color:var(--acc)}
-.by{color:var(--mut);font-size:.85rem;letter-spacing:3px;margin-top:8px}
-h2.sec{font-family:'Baloo Da 2',cursive;font-size:1.45rem;margin:26px 2px 12px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(max-width:520px){h1{font-size:2.1rem}.grid{gap:10px}}
-.subj{cursor:pointer;text-align:left;color:var(--txt);border-radius:20px;padding:18px 16px;font-family:inherit;transition:transform .15s;background:linear-gradient(145deg,var(--card2),var(--card));border:1px solid rgba(255,255,255,.12);box-shadow:0 8px 24px rgba(0,0,0,.35)}
-.subj:active{transform:scale(.97)}
-.subj .ic{font-size:2rem}
-.subj h3{font-family:'Baloo Da 2',cursive;font-size:1.35rem;margin:4px 0 2px}
-.subj p{color:var(--mut);font-size:.9rem}
-.subj .bar{height:7px;background:rgba(255,255,255,.12);border-radius:99px;margin-top:12px;overflow:hidden}
-.subj .bar i{display:block;height:100%;border-radius:99px;width:0;transition:width .6s}
-.subj .pct{font-size:.82rem;color:var(--mut);margin-top:5px}
-.model{width:100%;margin-top:14px;border:none;cursor:pointer;font-family:inherit;color:#241a00;background:linear-gradient(90deg,#ffd166,#ffb703);border-radius:20px;padding:18px;text-align:left;box-shadow:0 10px 28px rgba(255,183,3,.3)}
-.model h3{font-family:'Baloo Da 2',cursive;font-size:1.4rem}
-.model p{font-weight:600;opacity:.8}
-.topics{display:flex;flex-wrap:wrap;gap:8px}
-.topic{cursor:pointer;font-family:inherit;background:rgba(255,255,255,.08);color:var(--txt);border:1px solid rgba(255,255,255,.16);border-radius:99px;padding:8px 14px;font-size:.95rem;font-weight:600}
-.topic:active{background:rgba(255,209,102,.3)}
-.topic small{color:var(--acc);font-weight:700}
-.back{background:none;border:none;color:var(--acc);font-family:inherit;font-size:1rem;font-weight:700;cursor:pointer;padding:6px 0}
-.qcard{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid rgba(255,255,255,.13);border-radius:22px;padding:20px 18px;box-shadow:0 12px 32px rgba(0,0,0,.4);margin-top:10px}
-.qmeta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-.chip{font-size:.8rem;font-weight:700;padding:3px 11px;border-radius:99px;background:rgba(76,201,240,.16);color:#aee7ff;border:1px solid rgba(76,201,240,.35)}
-.chip.exam{background:rgba(255,209,102,.14);color:var(--acc);border-color:rgba(255,209,102,.4)}
-.qtext{font-size:1.22rem;font-weight:600;line-height:1.55;margin-bottom:16px;white-space:pre-wrap}
-.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;font-family:inherit;font-size:1.05rem;color:var(--txt);background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.14);border-radius:16px;padding:13px 15px;margin-bottom:10px;cursor:pointer;transition:.15s}
-.opt .ltr{flex:0 0 30px;height:30px;border-radius:50%;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-weight:700}
-.opt.sel{border-color:var(--acc);background:rgba(255,209,102,.14)}
-.opt.right{border-color:var(--grn);background:rgba(46,230,168,.16)}
-.opt.wrong{border-color:var(--red);background:rgba(255,107,129,.16)}
-.opt:disabled{cursor:default;opacity:.92}
-.explain{margin-top:14px;background:rgba(46,230,168,.09);border:1px solid rgba(46,230,168,.35);border-radius:16px;padding:15px 16px;line-height:1.65}
-.explain h4{color:var(--grn);margin-bottom:6px;font-size:1.05rem}
-.explain.bad{background:rgba(255,107,129,.09);border-color:rgba(255,107,129,.4)}
-.explain.bad h4{color:var(--red)}
-.btnrow{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
-.btn{flex:1;min-width:130px;border:none;cursor:pointer;font-family:inherit;font-weight:700;font-size:1.05rem;border-radius:16px;padding:14px;color:#241a00;background:linear-gradient(90deg,#ffd166,#ffb703)}
-.btn.ghost{background:rgba(255,255,255,.09);color:var(--txt);border:1px solid rgba(255,255,255,.2)}
-.btn:disabled{opacity:.45}
-.prog{height:9px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden;margin:8px 0 4px}
-.prog i{display:block;height:100%;background:linear-gradient(90deg,#4cc9f0,#2ee6a8);transition:width .3s}
-.qhead{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--mut)}
-.timer{color:var(--acc);font-size:1.15rem}
-.timer.low{color:var(--red)}
-.palette{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
-.palette button{width:38px;height:38px;border-radius:11px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:var(--txt);font-family:inherit;font-weight:700;cursor:pointer}
-.palette button.done{background:rgba(46,230,168,.3)}
-.palette button.cur{outline:2px solid var(--acc)}
-.score{text-align:center;padding:10px 0}
-.score .big{font-family:'Baloo Da 2',cursive;font-size:3.4rem;color:var(--acc)}
-.countsel{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}
-.countsel button{cursor:pointer;font-family:inherit;font-weight:700;border-radius:99px;padding:9px 18px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.07);color:var(--txt)}
-.countsel button.on{background:var(--acc);color:#241a00;border-color:var(--acc)}
-.load{text-align:center;padding:50px 10px;color:var(--mut);font-size:1.1rem}
-.spin{width:44px;height:44px;border:5px solid rgba(255,255,255,.15);border-top-color:var(--acc);border-radius:50%;margin:0 auto 14px;animation:sp .8s linear infinite}
-@keyframes sp{to{transform:rotate(360deg)}}
-footer{text-align:center;color:var(--mut);font-size:.88rem;margin-top:44px;line-height:1.7}
-
-.installbar{display:none;align-items:center;gap:12px;background:linear-gradient(90deg,rgba(255,209,102,.18),rgba(76,201,240,.16));border:1px solid rgba(255,209,102,.45);border-radius:18px;padding:14px 16px;margin:16px 0 4px;text-align:left}
-.installbar.show{display:flex}
-.installbar .ic{font-size:1.9rem}
-.installbar p{flex:1;font-weight:600;line-height:1.45}
-.installbar p small{display:block;color:var(--mut);font-weight:500}
-.installbar .go{border:none;cursor:pointer;font-family:inherit;font-weight:700;border-radius:12px;padding:11px 18px;color:#241a00;background:linear-gradient(90deg,#ffd166,#ffb703);font-size:1rem}
-.installbar .x{border:none;background:none;color:var(--mut);font-size:1.25rem;cursor:pointer;padding:4px}
-</style>
 </head>
 <body>
+<div class="aurora"></div>
 <div class="wrap">
-<header>
-  <span class="badge">★ NTRCA প্রিলিমিনারি ★</span>
+ <div class="hero">
+  <div><span class="prembadge">★ NTRCA প্রিলিমিনারি ★</span></div>
   <h1>🎓 NTRCA কুইজ গেম</h1>
-  <p class="sub">শিক্ষক নিবন্ধনসহ বিগত চাকরির পরীক্ষার আসল MCQ — বিষয় ও টপিক ধরে মুখস্থ করো, মডেল টেস্ট দাও!</p>
-  <div class="stats">
-    <span class="stat">❓ <b>১০,০০০</b> MCQ</span>
-    <span class="stat">📖 <b>৪</b> বিষয় · <b>১৭৫</b> টপিক</span>
-    <span class="stat">🏫 <b>৪৬৪</b> পরীক্ষা</span>
-    <span class="stat">🎯 আয়ত্ত <b id="mastery">০%</b></span>
-    <span class="stat">🔥 ধারাবাহিক <b id="streak">০</b> দিন</span>
+  <p>শিক্ষক নিবন্ধনসহ বিগত চাকরির পরীক্ষার আসল MCQ — বিষয় ও টপিক ধরে মুখস্থ করো, মডেল টেস্ট দাও!</p>
+  <div class="pills">
+   <span class="pill">❓ ১০,০০০টি MCQ</span><span class="pill">📖 ৪টি বিষয় · ১৭৫ টপিক</span>
+   <span class="pill">🏫 ৪৬৪টি পরীক্ষা</span><span class="pill" id="masteryPill">🎯 আয়ত্ত ০%</span><span class="pill" id="streakPill">🔥 ধারাবাহিক ০ দিন</span>
   </div>
-  <div class="by">MD ABDULLAH</div>
-</header>
-<div class="installbar" id="installBar">
-  <span class="ic">📲</span>
-  <p>অ্যাপ হিসেবে ইনস্টল করো!<small>হোম স্ক্রিন থেকে এক ট্যাপে খুলবে, অফলাইনেও চলবে</small></p>
-  <button class="go" id="installBtn">ইনস্টল</button>
-  <button class="x" id="installX" aria-label="বন্ধ করো">✕</button>
+ </div>
+
+ <!-- হোম -->
+ <div id="home">
+  <div class="card"><h2>🎮 মোড বাছাই করো</h2><div class="modes" id="modeGrid"></div></div>
+  <div class="card">
+   <h2>📖 বিষয় বাছাই করো <small style="font-size:13px;opacity:.8">(একটা বা সব)</small></h2>
+   <div class="chips" style="margin-bottom:10px">
+    <button class="chip on" id="allChBtn">🌟 সব বিষয়</button>
+    <button class="chip" id="wrongChBtn">❌ ভুলগুলো আবার</button>
+    <button class="chip" id="bookmarkChBtn">⭐ বুকমার্ক</button>
+    <button class="chip" id="weakChBtn">🎯 দুর্বল টপিক</button>
+   </div>
+   <div class="subjgrid" id="subjGrid"></div>
+   <h2>📚 টপিক বাছাই করো <small style="font-size:13px;opacity:.8">(না বাছলে সব টপিক)</small></h2>
+   <input id="chSearch" type="text" placeholder="🔍 টপিক খুঁজো… (যেমন: সমাস, Vocabulary, জ্যামিতি)"
+    style="width:100%;border:1.5px solid rgba(196,181,253,.5);border-radius:13px;background:rgba(255,255,255,.08);
+    color:#fff;padding:11px 14px;font-size:15px;font-family:inherit;margin-bottom:10px">
+   <div class="chgrid" id="chGrid"></div>
+  </div>
+  <div class="card"><h2>🔢 কয়টা প্রশ্ন?</h2><div class="chips" id="countChips"></div>
+   <p class="msg" id="homeMsg"></p></div>
+  <button class="btn" id="startBtn">▶️ শুরু করো</button>
+ </div>
+
+ <!-- কুইজ -->
+ <div id="quiz" class="hidden">
+  <div class="card">
+   <div class="topbar">
+    <span class="scorebox" id="qCount">১/১০</span>
+    <span class="scorebox">⭐ <span id="qScore">০</span></span>
+    <span class="scorebox">✅ <span id="qRight">০</span></span>
+    <span class="scorebox">🔥 <span id="qStreak">০</span></span>
+    <span class="scorebox" id="qTimer">⏱️ ০:০০</span>
+    <button class="scorebox" id="bookmarkBtn" style="cursor:pointer;font-family:inherit;color:#fff">☆ বুকমার্ক</button>
+   </div>
+   <div class="progress"><i id="qBar" style="width:0%"></i></div>
+   <div class="qcard" id="qCard">
+    <span class="qtag" id="qTag"></span><span class="qtag exam" id="qExam"></span>
+    <div class="qtext" id="qText"></div>
+    <div id="qOpts"></div>
+   </div>
+   <div class="feedback" id="feedback"></div>
+   <div class="explbox" id="explBox"></div>
+   <button class="btn secondary hidden" id="relBtn">🔗 সম্পর্কিত প্রশ্ন</button>
+   <div class="row">
+    <button class="btn secondary" id="quitBtn">🏠 হোম</button>
+    <button class="btn secondary hidden" id="nextBtn">পরের প্রশ্ন ➜</button>
+   </div>
+  </div>
+ </div>
+
+ <!-- মুখস্থ ফ্ল্যাশকার্ড -->
+ <div id="flash" class="hidden">
+  <div class="card">
+   <div class="topbar">
+    <span class="scorebox" id="fCount">১/১০</span>
+    <span class="scorebox">🧠 জানি <span id="fKnow">০</span></span>
+    <span class="scorebox">🔁 আবার <span id="fAgain">০</span></span>
+   </div>
+   <div class="progress"><i id="fBar" style="width:0%"></i></div>
+   <div class="flash" id="flashCard"><div class="flashinner">
+    <div class="face front"><span class="qtag" id="fTag"></span>
+     <div class="big" id="fQ"></div><small>👆 কার্ডে ট্যাপ করলে উত্তর দেখবে</small></div>
+    <div class="face back"><small>সঠিক উত্তর</small>
+     <div class="ans" id="fA"></div><div class="big" id="fOpts" style="font-size:15.5px"></div><div id="fExpl" style="font-size:14.5px;line-height:1.6;color:#bae6fd;text-align:left"></div></div>
+   </div></div>
+   <div class="row" style="margin-top:14px">
+    <button class="btn secondary" id="fAgainBtn">🔁 জানি না, আবার দেখাও</button>
+    <button class="btn" id="fKnowBtn" style="animation:none">✅ মুখস্থ হয়েছে</button>
+   </div>
+   <button class="btn secondary" id="fQuitBtn" style="margin-top:10px">🏠 হোম</button>
+  </div>
+ </div>
+
+ <!-- ফলাফল -->
+ <div id="result" class="hidden">
+  <div class="card" style="text-align:center">
+   <div class="ring" id="resRing">০%</div>
+   <h2 id="resTitle" style="font-size:25px">ফলাফল</h2>
+   <div class="resgrid">
+    <div class="resbox"><div class="n" id="resRight">০</div><div class="l">✅ সঠিক</div></div>
+    <div class="resbox"><div class="n" id="resWrong">০</div><div class="l">❌ ভুল</div></div>
+    <div class="resbox"><div class="n" id="resTime">০:০০</div><div class="l">⏱️ সময়</div></div>
+   </div>
+   <p class="msg" id="resMsg"></p>
+   <div class="review" id="reviewBox"></div>
+   <div class="row" style="margin-top:13px">
+    <button class="btn" id="againBtn" style="animation:none">🔄 আবার খেলো</button>
+    <button class="btn secondary" id="resHomeBtn">🏠 হোম</button>
+   </div>
+   <button class="btn secondary hidden" id="retryWrongBtn" style="margin-top:10px">❌ শুধু ভুলগুলো আবার দাও</button>
+   <button class="btn secondary" id="shareBtn" style="margin-top:10px">📤 ফলাফল শেয়ার করো</button>
+  </div>
+ </div>
+ <footer>NTRCA কুইজ • মোঃ আব্দুল্লাহ</footer>
 </div>
-<main id="app"></main>
-<footer>প্রতিটি প্রশ্ন বিগত চাকরির পরীক্ষা থেকে সংগৃহীত · ব্যাখ্যা সহজ বাংলায়<br>© MD ABDULLAH · NTRCA কুইজ</footer>
+<div id="installBar" style="display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:99;
+ background:linear-gradient(135deg,#7c3aed,#db2777);color:#fff;border-radius:16px;padding:13px 15px;
+ box-shadow:0 12px 32px rgba(0,0,0,.45);align-items:center;gap:10px">
+ <div style="flex:1;font-weight:700;line-height:1.45">📱 অ্যাপ হিসেবে ইনস্টল করো<br><small style="font-weight:400;opacity:.9">অফলাইনেও খেলা যাবে</small></div>
+ <button id="installBtn" style="border:0;background:#fbbf24;color:#3b0764;font-weight:800;border-radius:11px;padding:10px 15px;cursor:pointer;font-family:inherit">ইনস্টল</button>
+ <button id="installClose" style="border:0;background:transparent;color:#fff;font-size:19px;cursor:pointer">✕</button>
 </div>
+
 <script>
-const SUBJECTS=[
- {key:'bangla',name:'বাংলা',icon:'📚',color:'var(--bn)',desc:'সাহিত্য · ব্যাকরণ · বাগধারা'},
- {key:'english',name:'ইংরেজি',icon:'🔤',color:'var(--en)',desc:'Grammar · Vocabulary · Literature'},
- {key:'math',name:'গণিত',icon:'➗',color:'var(--mt)',desc:'পাটিগণিত · বীজগণিত · জ্যামিতি'},
- {key:'gk',name:'সাধারণ জ্ঞান',icon:'🌍',color:'var(--gk)',desc:'বাংলাদেশ · আন্তর্জাতিক · ICT · বিজ্ঞান'}
+var BN='০১২৩৪৫৬৭৮৯';
+function bn(n){return Math.floor(n).toLocaleString('en-IN').replace(/\d/g,function(d){return BN[+d];});}
+function bnDec(n){return String(Math.round(n*100)/100).replace(/\d/g,function(d){return BN[+d];}).replace('-','−');}
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+var SUBJECTS=[
+ {key:'bangla',name:'বাংলা',icon:'📚',pre:'bn-'},
+ {key:'english',name:'ইংরেজি',icon:'🔤',pre:'en-'},
+ {key:'math',name:'গণিত',icon:'➗',pre:'math-'},
+ {key:'gk',name:'সাধারণ জ্ঞান',icon:'🌍',pre:'gk-'}
 ];
-const BN=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
-const LTR=['ক','খ','গ','ঘ'];
-const app=document.getElementById('app');
-let META=null,session=null,timerInt=null,pickN=20;
-const store={
- get(){try{return JSON.parse(localStorage.getItem('ntrcaQuiz')||'{}')}catch(e){return{}}},
- set(v){try{localStorage.setItem('ntrcaQuiz',JSON.stringify(v))}catch(e){}}
-};
-function record(id,ok){
- const s=store.get();s.seen=s.seen||{};s.seen[id]=ok?1:0;
- const today=new Date().toDateString();
- if(s.lastDay!==today){
-   const y=new Date(Date.now()-864e5).toDateString();
-   s.streak=(s.lastDay===y)?(s.streak||0)+1:1;s.lastDay=today;
- }
- store.set(s);paintStats();
-}
-function paintStats(){
- const s=store.get(),seen=s.seen||{},ids=Object.keys(seen);
- const ok=ids.filter(i=>seen[i]).length;
- document.getElementById('mastery').textContent=BN(ids.length?Math.round(ok/10000*1000)/10:0)+'%';
- document.getElementById('streak').textContent=BN(s.streak||0);
-}
-function subjMastery(key){
- const seen=store.get().seen||{};
- const pre={bangla:'bn-',english:'en-',math:'math-',gk:'gk-'}[key];
- const ids=Object.keys(seen).filter(i=>i.startsWith(pre));
- return ids.length?Math.round(ids.filter(i=>seen[i]).length/2500*1000)/10:0;
-}
+var META={"bangla":{"cat":"বাংলা","count":2500,"topics":[["সাহিত্য",422],["বাগধারা",152],["সমাস",145],["বানান",145],["সন্ধি",124],["কারক",115],["এক কথায় প্রকাশ",115],["সমার্থক শব্দ",108],["ধ্বনি ও বর্ণ",108],["বিপরীত শব্দ",104],["শব্দার্থ",90],["প্রত্যয়",73],["শব্দের উৎস",68],["উপসর্গ",65],["বাক্য",64],["শব্দ",62],["ভাষারীতি",54],["পারিভাষিক শব্দ",46],["পদ",42],["ব্যাকরণ",42],["যতি চিহ্ন",35],["লিঙ্গ",32],["বিদেশি শব্দ",30],["শুদ্ধ বাক্য",29],["ধ্বনি পরিবর্তন",22],["ক্রিয়া",20],["যুক্তাক্ষর",18],["অনুবাদ",17],["ভাষা",15],["অব্যয়",13],["ভাষার উৎস",12],["ছন্দ",12],["উচ্চারণ",12],["বচন",10],["ণ-ত্ব ও ষ-ত্ব বিধান",10],["বিশেষণ",9],["অনুসর্গ",9],["প্রবাদ",9],["নির্মিতি",8],["দ্বিরুক্তি",7],["ধাতু",6],["অলংকার",6],["বাচ্য",4],["বিভক্তি",4],["ণ-ত্ব বিধান",3],["ষ-ত্ব বিধান",1],["বিরামচিহ্ন",1],["সংখ্যাবাচক শব্দ",1],["শব্দের শ্রেণিবিভাগ",1]]},"english":{"cat":"ইংরেজি","count":2500,"topics":[["Vocabulary",280],["Literature",239],["Preposition",177],["Idiom/Phrase",166],["Translation",123],["Synonym",119],["Spelling",113],["Verb Form",101],["Parts of Speech",101],["Antonym",99],["Transformation",90],["Voice",89],["Word Formation",86],["Correct Sentence",74],["Phrasal Verb",62],["Narration",52],["Sentence",43],["Sentence Correction",43],["Gerund",41],["Number",41],["Conditional",36],["Article",35],["Noun",33],["Analogy",32],["Subject-Verb Agreement",30],["Proverb",24],["Tense",22],["Gender",21],["Conjunction",21],["Pronoun",17],["Participle",14],["Phrase",11],["Verb",10],["Clause",10],["Quantifier",9],["Causative",7],["Subjunctive",6],["Determiner",5],["Tag Question",4],["Degree",4],["Completing Sentence",3],["Grammar",2],["Infinitive",1],["Parallel Structure",1],["Relative Pronoun",1],["Sentence Meaning",1],["Right Form of Verb",1]]},"math":{"cat":"গণিত","count":2500,"topics":[["জ্যামিতি",245],["পরিমিতি",243],["বীজগণিত",182],["সংখ্যা",160],["শতকরা",149],["অনুপাত",117],["সমীকরণ",113],["লাভ-ক্ষতি",107],["ধারা",95],["সুদ",92],["গড়",82],["কাজ ও সময়",75],["ত্রিকোণমিতি",74],["সূচক",72],["ভগ্নাংশ",61],["লগারিদম",53],["দূরত্ব ও সময়",42],["ল.সা.গু",38],["সম্ভাবনা",37],["বয়স",32],["উৎপাদক",31],["সেট",30],["পরিমাপ",28],["বিন্যাস-সমাবেশ",25],["বীজগাণিতিক রাশি",23],["ঐকিক নিয়ম",21],["অসমতা",20],["ল.সা.গু-গ.সা.গু",19],["গ.সা.গু",17],["স্থানাঙ্ক জ্যামিতি",17],["ঐকিক",16],["সূচক ও লগারিদম",15],["সংখ্যা পদ্ধতি",14],["মিশ্রণ",13],["গতি ও দূরত্ব",13],["পরিসংখ্যান",12],["ল.সা.গু. ও গ.সা.গু.",12],["অনুপাত ও সমানুপাত",12],["গতি",10],["ফাংশন",9],["সুদকষা",9],["নৌকা-স্রোত",8],["দশমিক",7],["বিন্যাস ও সমাবেশ",6],["ল.সা.গু/গ.সা.গু",5],["ঐকিক/গতি",5],["সেট ও ফাংশন",5],["ক্যালেন্ডার",4],["ট্রেন ও গতি",4],["সমানুপাত",3],["সূচক/লগারিদম",2],["শতকরা/সেট",2],["গড়/গতি",2],["গড়/বয়স",2],["ম্যাট্রিক্স",2],["দিক নির্ণয়",1],["বিন্যাস",1],["অনুপাত/গতি",1],["শতকরা/ঐকিক",1],["ভগ্নাংশ/শতকরা",1],["অনুপাত/মিশ্রণ",1],["লগারিদম/ধারা",1],["যুক্তি",1]]},"gk":{"cat":"সাধারণ জ্ঞান","count":2500,"topics":[["বিজ্ঞান",446],["আন্তর্জাতিক",419],["বাংলাদেশ বিষয়াবলি",344],["ICT",287],["ভূগোল",244],["বাংলাদেশের ইতিহাস",144],["সংস্থা",131],["বাংলাদেশের ইতিহাস/মুক্তিযুদ্ধ",109],["সংবিধান/রাজনীতি",86],["সাহিত্য/সংস্কৃতি",75],["খেলাধুলা/পুরস্কার",65],["অর্থনীতি",46],["ইতিহাস ও মুক্তিযুদ্ধ",36],["সংস্থা ও সংগঠন",26],["বাংলাদেশের ভূগোল",23],["নৈতিকতা/সুশাসন",19]]}};
+var TOTAL=10000;
+function subjName(key){for(var i=0;i<SUBJECTS.length;i++)if(SUBJECTS[i].key===key)return SUBJECTS[i].name;return key;}
+
+/* বিষয়ের ডেটা lazy-load: data/<key>.js -> window.QDATA[key] */
 window.QDATA=window.QDATA||{};
+var loaded={};
 function loadSubject(key){
- if(window.QDATA[key])return Promise.resolve(window.QDATA[key]);
- return new Promise((res,rej)=>{
-  const sc=document.createElement('script');
-  sc.src='data/'+key+'.js';sc.onload=()=>res(window.QDATA[key]);sc.onerror=rej;
+ if(loaded[key])return Promise.resolve(loaded[key]);
+ return new Promise(function(res,rej){
+  var sc=document.createElement('script');
+  sc.src='data/'+key+'.js';
+  sc.onload=function(){
+   loaded[key]=(window.QDATA[key]||[]).map(function(q){
+    return{id:q.i,q:q.q,options:q.o,answer:q.a,topic:q.t,exam:q.e,expl:q.x,rel:q.r,subj:key};
+   });
+   res(loaded[key]);
+  };
+  sc.onerror=rej;
   document.head.appendChild(sc);
  });
 }
-function loading(msg){app.innerHTML='<div class="load"><div class="spin"></div>'+(msg||'প্রশ্ন লোড হচ্ছে…')+'</div>'}
-const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function home(){
- clearInterval(timerInt);session=null;paintStats();
- app.innerHTML='<h2 class="sec">📖 বিষয় বেছে নাও</h2><div class="grid">'+
-  SUBJECTS.map(s=>{const m=subjMastery(s.key);return `<button class="subj" onclick="subjectPage('${s.key}')">
-   <div class="ic">${s.icon}</div><h3 style="color:${s.color}">${s.name}</h3><p>${s.desc}</p>
-   <p style="margin-top:6px">❓ ২,৫০০ MCQ</p>
-   <div class="bar"><i style="width:${m}%;background:${s.color}"></i></div>
-   <div class="pct">🎯 আয়ত্ত ${BN(m)}%</div></button>`}).join('')+'</div>'+
-  `<button class="model" onclick="startModel()"><h3>⏱️ মডেল টেস্ট — NTRCA প্যাটার্ন</h3>
-   <p>১০০ MCQ (প্রতি বিষয়ে ২৫) · ৬০ মিনিট · ভুলে −০.২৫ · শেষে ব্যাখ্যাসহ রিভিউ</p></button>
-   <h2 class="sec">🎲 ঝটপট প্র্যাকটিস</h2>
-   <div class="topics">${SUBJECTS.map(s=>`<button class="topic" onclick="quickPractice('${s.key}')">${s.icon} ${s.name} — ২০টি</button>`).join('')}</div>`;
- window.scrollTo(0,0);
-}
-async function subjectPage(key){
- const s=SUBJECTS.find(x=>x.key===key);loading(s.name+' টপিক লোড হচ্ছে…');
- if(!META){try{META=await(await fetch('data/meta.json')).json()}catch(e){META=null}}
- const topics=META?META[key].topics:[];
- app.innerHTML=`<button class="back" onclick="home()">← হোম</button>
-  <h2 class="sec">${s.icon} ${s.name} — টপিক বেছে নাও</h2>
-  <div class="countsel" id="countsel">${[10,20,50].map(n=>`<button data-n="${n}" class="${n===pickN?'on':''}" onclick="pickCount(this)">${BN(n)}টি প্রশ্ন</button>`).join('')}</div>
-  <div class="topics">
-   <button class="topic" style="background:rgba(255,209,102,.2)" onclick="practice('${key}',null)">🌟 সব টপিক মিলিয়ে <small>২,৫০০</small></button>
-   ${topics.map((t,i)=>`<button class="topic" onclick="practiceTopic('${key}',${i})">${esc(t[0])} <small>${BN(t[1])}</small></button>`).join('')}
-  </div>`;
- window.scrollTo(0,0);
-}
-function pickCount(el){pickN=+el.dataset.n;document.querySelectorAll('#countsel button').forEach(b=>b.classList.toggle('on',b===el))}
-function practiceTopic(key,i){practice(key,META[key].topics[i][0])}
-async function quickPractice(key){pickN=20;practice(key,null)}
-async function practice(key,topic){
- const s=SUBJECTS.find(x=>x.key===key);loading(s.name+' প্রশ্ন লোড হচ্ছে…');
- const data=await loadSubject(key);
- let pool=topic?data.filter(q=>q.t===topic):data;
- const seen=store.get().seen||{};
- pool=shuffle(pool).sort((a,b)=>(seen[a.i]?1:0)-(seen[b.i]?1:0));
- session={mode:'practice',key,topic,qs:pool.slice(0,Math.min(pickN,pool.length)),idx:0,score:0,answered:false,pool:data,myAnswers:{}};
- renderQ();
-}
-function renderQ(){
- const q=session.qs[session.idx];
- app.innerHTML=`<button class="back" onclick="home()">← হোম</button>
-  <div class="qhead"><span>প্রশ্ন ${BN(session.idx+1)} / ${BN(session.qs.length)}</span><span>✅ ${BN(session.score)}</span></div>
-  <div class="prog"><i style="width:${session.idx/session.qs.length*100}%"></i></div>
-  <div class="qcard">
-   <div class="qmeta"><span class="chip">📖 ${esc(q.t)}</span><span class="chip exam">🏫 ${esc(q.e)}</span></div>
-   <div class="qtext">${esc(q.q)}</div>
-   <div>${q.o.map((o,i)=>`<button class="opt" onclick="answer(${i})"><span class="ltr">${LTR[i]}</span><span>${esc(o)}</span></button>`).join('')}</div>
-   <div id="fb"></div>
-  </div>`;
- window.scrollTo(0,0);
-}
-function answer(i){
- if(session.answered)return;session.answered=true;
- const q=session.qs[session.idx],ok=i===q.a;
- session.myAnswers[q.i]=i;
- if(ok)session.score++;record(q.i,ok);
- document.querySelectorAll('.opt').forEach((el,j)=>{
-   el.disabled=true;
-   if(j===q.a)el.classList.add('right');else if(j===i)el.classList.add('wrong');
- });
- const inSession=new Set(session.qs.map(x=>x.i));
- const rel=session.pool.filter(x=>x.i!==q.i&&q.r&&x.r===q.r&&!inSession.has(x.i));
- session._rel=rel;
- document.getElementById('fb').innerHTML=`
-  <div class="explain ${ok?'':'bad'}"><h4>${ok?'🎉 সঠিক উত্তর!':'❌ ভুল হয়েছে — সঠিক উত্তর: '+LTR[q.a]+') '+esc(q.o[q.a])}</h4>
-  <p>💡 <b>ব্যাখ্যা:</b> ${esc(q.x)}</p></div>
-  <div class="btnrow">
-   ${rel.length?`<button class="btn ghost" onclick="relatedNext()">🔗 সম্পর্কিত প্রশ্ন (${BN(rel.length)}টি)</button>`:''}
-   <button class="btn" onclick="nextQ()">${session.idx+1<session.qs.length?'পরের প্রশ্ন →':'ফলাফল দেখো 🏁'}</button>
-  </div>`;
-}
-function relatedNext(){
- if(session._rel&&session._rel.length)session.qs.splice(session.idx+1,0,session._rel[0]);
- nextQ();
-}
-function nextQ(){
- session.idx++;session.answered=false;
- if(session.idx<session.qs.length)renderQ();else result(false);
-}
-function result(isModel){
- clearInterval(timerInt);
- const total=session.qs.length,ok=session.score;
- let extra='';
- if(isModel){
-   const attempted=session.answers.filter(a=>a!==null).length;
-   const wrong=attempted-ok,skipped=total-attempted;
-   const marks=Math.round((ok-wrong*0.25)*100)/100;
-   extra=`<p>✅ সঠিক ${BN(ok)} · ❌ ভুল ${BN(wrong)} · ⏭️ বাদ ${BN(skipped)}</p>
-          <p style="font-size:1.15rem;margin-top:6px">🏆 নম্বর (নেগেটিভসহ): <b style="color:var(--acc)">${BN(marks)} / ${BN(total)}</b></p>`;
- }
- const pct=Math.round(ok/total*100);
- const msg=pct>=80?'অসাধারণ! 🏆':pct>=60?'খুব ভালো! 💪':pct>=40?'ভালো হচ্ছে, চালিয়ে যাও! 📚':'আরেকটু প্র্যাকটিস করলেই হবে! 🌱';
- app.innerHTML=`<div class="qcard score"><div style="font-size:3rem">${pct>=60?'🎉':'📚'}</div>
-  <div class="big">${BN(ok)} / ${BN(total)}</div><p style="font-size:1.2rem;font-weight:700">${msg} (${BN(pct)}%)</p>${extra}
-  <div class="btnrow"><button class="btn ghost" onclick="home()">🏠 হোম</button>
-  <button class="btn" onclick="review()">📖 ব্যাখ্যাসহ রিভিউ</button></div></div>`;
- window.scrollTo(0,0);
-}
-function review(){
- const items=session.qs.map((q,i)=>{
-   const mine=session.mode==='model'?session.answers[i]:session.myAnswers[q.i];
-   const ok=mine===q.a;
-   return `<div class="qcard"><div class="qmeta"><span class="chip">📖 ${esc(q.t)}</span><span class="chip exam">🏫 ${esc(q.e)}</span>
-    <span class="chip" style="${ok?'background:rgba(46,230,168,.18);color:var(--grn)':'background:rgba(255,107,129,.16);color:var(--red)'}">${ok?'✅ সঠিক':(mine===null||mine===undefined?'⏭️ উত্তর দাওনি':'❌ ভুল')}</span></div>
-    <div class="qtext" style="font-size:1.1rem">${BN(i+1)}. ${esc(q.q)}</div>
-    ${q.o.map((o,j)=>`<div class="opt ${j===q.a?'right':(j===mine?'wrong':'')}" style="cursor:default"><span class="ltr">${LTR[j]}</span><span>${esc(o)}</span></div>`).join('')}
-    <div class="explain"><h4>💡 ব্যাখ্যা</h4><p>${esc(q.x)}</p></div></div>`;
- }).join('');
- app.innerHTML=`<button class="back" onclick="home()">← হোম</button><h2 class="sec">📖 রিভিউ — ব্যাখ্যাসহ</h2>${items}
-  <div class="btnrow"><button class="btn" onclick="home()">🏠 হোমে ফিরো</button></div>`;
- window.scrollTo(0,0);
-}
-async function startModel(){
- loading('মডেল টেস্টের প্রশ্ন সাজানো হচ্ছে… (৪ বিষয় লোড হচ্ছে)');
- const parts=await Promise.all(SUBJECTS.map(s=>loadSubject(s.key)));
- const qs=parts.flatMap(d=>shuffle(d).slice(0,25));
- session={mode:'model',qs,idx:0,score:0,answers:Array(100).fill(null),ends:Date.now()+60*60*1000};
- renderModel();
- clearInterval(timerInt);
- timerInt=setInterval(()=>{
-   if(!session||session.mode!=='model'){clearInterval(timerInt);return}
-   const left=Math.max(0,session.ends-Date.now());
-   const el=document.getElementById('timer');
-   if(el){const m=Math.floor(left/60000),sec=Math.floor(left%60000/1000);
-     el.textContent='⏱️ '+BN(m)+':'+BN(String(sec).padStart(2,'0'));
-     el.classList.toggle('low',left<5*60000);}
-   if(left<=0)submitModel();
- },500);
-}
-function renderModel(){
- const q=session.qs[session.idx],sel=session.answers[session.idx];
- const left=Math.max(0,session.ends-Date.now());
- const m=Math.floor(left/60000),sec=Math.floor(left%60000/1000);
- app.innerHTML=`<div class="qhead"><span>⏱️ মডেল টেস্ট · প্রশ্ন ${BN(session.idx+1)} / ১০০</span><span class="timer" id="timer">⏱️ ${BN(m)}:${BN(String(sec).padStart(2,'0'))}</span></div>
-  <div class="prog"><i style="width:${session.answers.filter(a=>a!==null).length}%"></i></div>
-  <div class="qcard">
-   <div class="qmeta"><span class="chip">📖 ${esc(q.t)}</span><span class="chip exam">🏫 ${esc(q.e)}</span></div>
-   <div class="qtext">${esc(q.q)}</div>
-   ${q.o.map((o,i)=>`<button class="opt ${sel===i?'sel':''}" onclick="modelPick(${i})"><span class="ltr">${LTR[i]}</span><span>${esc(o)}</span></button>`).join('')}
-   <div class="btnrow">
-    <button class="btn ghost" ${session.idx===0?'disabled':''} onclick="modelGo(${session.idx-1})">← আগের</button>
-    ${session.idx<99?`<button class="btn" onclick="modelGo(${session.idx+1})">পরের →</button>`
-                    :`<button class="btn" onclick="submitModel()">🏁 জমা দাও</button>`}
-   </div>
-   ${session.idx<99?'<div class="btnrow"><button class="btn ghost" onclick="submitModel()">🏁 এখনই জমা দাও</button></div>':''}
-  </div>
-  <div class="palette">${session.qs.map((_,i)=>`<button class="${session.answers[i]!==null?'done':''} ${i===session.idx?'cur':''}" onclick="modelGo(${i})">${BN(i+1)}</button>`).join('')}</div>`;
- window.scrollTo(0,0);
-}
-function modelPick(i){session.answers[session.idx]=i;renderModel()}
-function modelGo(i){session.idx=i;renderModel()}
-function submitModel(){
- clearInterval(timerInt);
- session.score=session.qs.filter((q,i)=>session.answers[i]===q.a).length;
- session.qs.forEach((q,i)=>{if(session.answers[i]!==null)record(q.i,session.answers[i]===q.a)});
- result(true);
-}
-home();
-</script>
+function loadNeeded(keys){return Promise.all(keys.map(loadSubject));}
 
-<script>
-// PWA: service worker + install prompt
-if('serviceWorker' in navigator){
-  window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
-}
+/* অগ্রগতি: কোন প্রশ্ন আয়ত্ত হয়েছে, কোনটা ভুল হয়েছে */
+function loadProg(){try{return JSON.parse(localStorage.getItem('ntrcaQuizProgV2')||'{}');}catch(e){return{};}}
+var prog=loadProg();
+if(!prog.mastered)prog.mastered={};
+if(!prog.wrong)prog.wrong={};
+if(!prog.bookmarks)prog.bookmarks={};
+if(!prog.days)prog.days={};
+if(!prog.meta)prog.meta={};
+/* আগের সংস্করণের অগ্রগতি থাকলে নিয়ে আসা */
+try{
+ var old=JSON.parse(localStorage.getItem('ntrcaQuiz')||'{}');
+ if(old.seen&&!Object.keys(prog.mastered).length&&!Object.keys(prog.wrong).length){
+  Object.keys(old.seen).forEach(function(id){
+   if(old.seen[id])prog.mastered[id]=1;else prog.wrong[id]=1;
+  });
+ }
+}catch(e){}
 (function(){
-  let deferred=null;
-  const bar=document.getElementById('installBar');
-  const dismissed=()=>{try{return Date.now()-(+localStorage.getItem('ntrcaInstallDismissed')||0)<7*864e5}catch(e){return false}};
-  window.addEventListener('beforeinstallprompt',e=>{
-    e.preventDefault();deferred=e;
-    if(!dismissed()&&!window.matchMedia('(display-mode: standalone)').matches)bar.classList.add('show');
+ var today=new Date();
+ var key=today.getFullYear()+'-'+(today.getMonth()+1)+'-'+today.getDate();
+ prog.days[key]=1;saveProg();
+})();
+function studyStreak(){
+ var streak=0,d=new Date();
+ while(true){
+  var key=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+  if(prog.days[key]){streak++;d.setDate(d.getDate()-1);}
+  else break;
+ }
+ return streak;
+}
+function saveProg(){try{localStorage.setItem('ntrcaQuizProgV2',JSON.stringify(prog));}catch(e){}}
+function masteryPct(){
+ return Math.round(Object.keys(prog.mastered).length/TOTAL*100);
+}
+function subjMastered(key){
+ var pre='';SUBJECTS.forEach(function(s){if(s.key===key)pre=s.pre;});
+ return Object.keys(prog.mastered).filter(function(id){return id.indexOf(pre)===0;}).length;
+}
+function topicMastered(key,topic){
+ return Object.keys(prog.mastered).filter(function(id){
+  var m=prog.meta[id];return m&&m.s===key&&m.t===topic;
+ }).length;
+}
+function rememberMeta(q){prog.meta[q.id]={s:q.subj,t:q.topic};}
+
+var MODES=[
+ {id:'practice',emo:'🎯',name:'অনুশীলন',desc:'সঙ্গে সঙ্গে সঠিক উত্তর দেখবে'},
+ {id:'model',emo:'📝',name:'মডেল টেস্ট',desc:'১০০ প্রশ্ন, ৬০ মিনিট, ভুলে −০.২৫'},
+ {id:'flash',emo:'🧠',name:'মুখস্থ কার্ড',desc:'ফ্ল্যাশকার্ড উল্টে মুখস্থ করো'},
+ {id:'daily',emo:'📅',name:'দৈনিক চ্যালেঞ্জ',desc:'প্রতিদিন নতুন ২০ প্রশ্ন'}
+];
+var mode='practice',selSubject=null,selTopic=null,count=20,onlyWrong=false,onlyBookmark=false,chQuery='';
+
+function poolCount(){
+ if(onlyWrong)return Object.keys(prog.wrong).length;
+ if(onlyBookmark)return Object.keys(prog.bookmarks).length;
+ if(selSubject&&selTopic){
+  var t=META[selSubject].topics.filter(function(x){return x[0]===selTopic;})[0];
+  return t?t[1]:0;
+ }
+ if(selSubject)return META[selSubject].count;
+ return TOTAL;
+}
+function renderHome(){
+ $('masteryPill').textContent='🎯 আয়ত্ত '+bn(masteryPct())+'%';
+ $('streakPill').textContent='🔥 ধারাবাহিক '+bn(studyStreak())+' দিন';
+ var mg=$('modeGrid');mg.innerHTML='';
+ MODES.forEach(function(m){
+  var b=document.createElement('button');
+  b.className='mode'+(mode===m.id?' on':'');
+  b.innerHTML='<span class="emo">'+m.emo+'</span><b>'+m.name+'</b><small>'+m.desc+'</small>';
+  b.onclick=function(){mode=m.id;beep(700,.07,'triangle');renderHome();};
+  mg.appendChild(b);
+ });
+ var sg=$('subjGrid');sg.innerHTML='';
+ SUBJECTS.forEach(function(s){
+  var total=META[s.key].count,done=subjMastered(s.key);
+  var b=document.createElement('button');
+  b.className='chcard'+(selSubject===s.key&&!onlyWrong&&!onlyBookmark?' on':'');
+  b.innerHTML='<span class="no">'+s.icon+' '+esc(s.name)+'</span><span class="nm">'+bn(META[s.key].topics.length)+'টি টপিক</span>'+
+   '<span class="ct">'+bn(total)+'টি MCQ • আয়ত্ত '+bn(done)+'</span>'+
+   '<span class="bar"><i style="width:'+(total?done/total*100:0)+'%"></i></span>';
+  b.onclick=function(){
+   if(selSubject===s.key){selSubject=null;selTopic=null;}
+   else{selSubject=s.key;selTopic=null;}
+   onlyWrong=false;onlyBookmark=false;beep(700,.07,'triangle');renderHome();
+  };
+  sg.appendChild(b);
+ });
+ var cg=$('chGrid');cg.innerHTML='';
+ SUBJECTS.forEach(function(s){
+  if(selSubject&&selSubject!==s.key)return;
+  META[s.key].topics.forEach(function(t){
+   var name=t[0],total=t[1];
+   if(chQuery&&name.toLowerCase().indexOf(chQuery.toLowerCase())<0&&s.name.indexOf(chQuery)<0)return;
+   var done=topicMastered(s.key,name);
+   var b=document.createElement('button');
+   b.className='chcard'+(selSubject===s.key&&selTopic===name&&!onlyWrong&&!onlyBookmark?' on':'');
+   b.innerHTML='<span class="no">'+s.icon+' '+esc(s.name)+'</span><span class="nm">'+esc(name)+'</span>'+
+    '<span class="ct">'+bn(total)+'টি MCQ • আয়ত্ত '+bn(done)+'</span>'+
+    '<span class="bar"><i style="width:'+(total?done/total*100:0)+'%"></i></span>';
+   b.onclick=function(){
+    if(selSubject===s.key&&selTopic===name)selTopic=null;
+    else{selSubject=s.key;selTopic=name;}
+    onlyWrong=false;onlyBookmark=false;beep(700,.07,'triangle');renderHome();
+   };
+   cg.appendChild(b);
   });
-  document.getElementById('installBtn').addEventListener('click',async()=>{
-    bar.classList.remove('show');
-    if(!deferred)return;
-    deferred.prompt();
-    await deferred.userChoice;deferred=null;
+ });
+ $('allChBtn').classList.toggle('on',!selSubject&&!onlyWrong&&!onlyBookmark);
+ $('bookmarkChBtn').classList.toggle('on',onlyBookmark);
+ $('bookmarkChBtn').textContent='⭐ বুকমার্ক ('+bn(Object.keys(prog.bookmarks).length)+')';
+ $('wrongChBtn').classList.toggle('on',onlyWrong);
+ var wrongN=Object.keys(prog.wrong).length;
+ $('wrongChBtn').textContent='❌ ভুলগুলো আবার ('+bn(wrongN)+')';
+ var cc=$('countChips');cc.innerHTML='';
+ [5,10,15,20,25,30,40,50,75,100,0].forEach(function(n){
+  var b=document.createElement('button');
+  b.className='chip'+(count===n?' on':'');b.textContent=n===0?'🌟 সবগুলো':bn(n)+'টি';
+  b.onclick=function(){count=n;renderHome();};
+  cc.appendChild(b);
+ });
+ var poolN=poolCount();
+ $('homeMsg').textContent=onlyWrong&&!wrongN?'এখনো কোনো ভুল জমা হয়নি — আগে অনুশীলন করো!':
+  onlyBookmark&&!Object.keys(prog.bookmarks).length?'কোনো বুকমার্ক নেই — প্রশ্নের পাশে ☆ চাপ দিয়ে বুকমার্ক করো!':
+  mode==='model'?'📝 মডেল টেস্টে ৪ বিষয় থেকে ২৫টি করে মোট ১০০টি আসবে • ৬০ মিনিট • ভুলে −০.২৫':
+  'বাছাই করা প্রশ্ন: '+bn(poolN)+'টি';
+ $('startBtn').disabled=!poolN;
+ $('startBtn').style.opacity=poolN?1:.5;
+ $('startBtn').textContent='▶️ শুরু করো';
+}
+$('allChBtn').onclick=function(){selSubject=null;selTopic=null;onlyWrong=false;onlyBookmark=false;renderHome();};
+$('bookmarkChBtn').onclick=function(){onlyBookmark=true;onlyWrong=false;renderHome();};
+$('weakChBtn').onclick=function(){
+ /* সবচেয়ে বেশি ভুল জমা টপিক; তথ্য না থাকলে সবচেয়ে দুর্বল বিষয় */
+ var wrongByTopic={},masteredByTopic={};
+ Object.keys(prog.wrong).forEach(function(id){
+  var m=prog.meta[id];if(!m)return;
+  var k=m.s+'|'+m.t;wrongByTopic[k]=(wrongByTopic[k]||0)+1;
+ });
+ Object.keys(prog.mastered).forEach(function(id){
+  var m=prog.meta[id];if(!m)return;
+  var k=m.s+'|'+m.t;masteredByTopic[k]=(masteredByTopic[k]||0)+1;
+ });
+ var weakKey=null,weakScore=-1;
+ Object.keys(wrongByTopic).forEach(function(k){
+  var score=wrongByTopic[k]*2-(masteredByTopic[k]||0);
+  if(score>weakScore){weakScore=score;weakKey=k;}
+ });
+ if(weakKey){
+  var parts=weakKey.split('|');
+  selSubject=parts[0];selTopic=parts.slice(1).join('|');
+  onlyWrong=false;onlyBookmark=false;renderHome();
+  $('homeMsg').textContent='🎯 তোমার সবচেয়ে দুর্বল টপিক: '+subjName(selSubject)+' • '+selTopic+
+   ' (ভুল জমা '+bn(wrongByTopic[weakKey])+'টি) — এটা আগে শেষ করো!';
+  return;
+ }
+ var weak=null,weakPct=2;
+ SUBJECTS.forEach(function(s){
+  var pct=subjMastered(s.key)/META[s.key].count;
+  if(pct<weakPct){weakPct=pct;weak=s;}
+ });
+ if(weak){selSubject=weak.key;selTopic=null;onlyWrong=false;onlyBookmark=false;renderHome();
+  $('homeMsg').textContent='🎯 তোমার সবচেয়ে দুর্বল বিষয়: '+weak.name+' — এটা আগে শেষ করো!';}
+};
+$('chSearch').addEventListener('input',function(){chQuery=this.value.trim();renderHome();
+ var inp=$('chSearch');inp.focus();inp.setSelectionRange(inp.value.length,inp.value.length);});
+$('wrongChBtn').onclick=function(){onlyWrong=true;onlyBookmark=false;renderHome();};
+
+function neededKeys(){
+ if(mode==='model'||onlyWrong||onlyBookmark||!selSubject)
+  return SUBJECTS.map(function(s){return s.key;});
+ return [selSubject];
+}
+function poolQuestions(){
+ var pool=[];
+ SUBJECTS.forEach(function(s){if(loaded[s.key])pool=pool.concat(loaded[s.key]);});
+ if(onlyWrong)pool=pool.filter(function(q){return prog.wrong[q.id];});
+ else if(onlyBookmark)pool=pool.filter(function(q){return prog.bookmarks[q.id];});
+ else{
+  if(selSubject)pool=pool.filter(function(q){return q.subj===selSubject;});
+  if(selTopic)pool=pool.filter(function(q){return q.topic===selTopic;});
+ }
+ return pool;
+}
+function seededShuffle(a,seed){
+ a=a.slice();var s=seed;
+ function rnd(){s=(s*1664525+1013904223)%4294967296;return s/4294967296;}
+ for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}
+ return a;
+}
+
+/* শব্দ */
+var AC=null;
+function beep(f,d,type,delay){
+ try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();
+  var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+(delay||0);
+  o.type=type||'sine';o.frequency.value=f;
+  g.gain.setValueAtTime(.09,t);g.gain.exponentialRampToValueAtTime(.001,t+d);
+  o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d);}catch(e){}
+}
+function confetti(){
+ var colors=['#f5d67b','#a855f7','#ec4899','#22c55e','#38bdf8'];
+ for(var i=0;i<90;i++){
+  var d=document.createElement('div');d.className='confetti';
+  var sz=6+Math.random()*8;
+  d.style.width=sz+'px';d.style.height=sz*.6+'px';d.style.left=Math.random()*100+'vw';
+  d.style.background=colors[i%colors.length];
+  d.style.animationDuration=(2.4+Math.random()*2.2)+'s';
+  d.style.animationDelay=(Math.random()*.6)+'s';
+  document.body.appendChild(d);
+  (function(el){setTimeout(function(){el.remove();},5600);})(d);
+ }
+}
+function show(id){
+ ['home','quiz','flash','result'].forEach(function(s){$(s).classList.toggle('hidden',s!==id);});
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* ===== কুইজ ===== */
+var quiz=null;
+function startQuiz(customPool){
+ var begin=function(){
+  var qs;
+  if(customPool){
+   qs=shuffle(customPool);
+  }else if(mode==='model'){
+   qs=[];
+   SUBJECTS.forEach(function(s){qs=qs.concat(shuffle(loaded[s.key]).slice(0,25));});
+   qs=shuffle(qs);
+  }else{
+   var pool=poolQuestions();
+   if(!pool.length){renderHome();return;}
+   var n=mode==='daily'?20:(count===0?pool.length:count);
+   if(mode==='daily'){
+    var today=new Date();
+    var seed=today.getFullYear()*10000+(today.getMonth()+1)*100+today.getDate();
+    qs=seededShuffle(pool,seed).slice(0,n);
+   }else{
+    /* আগে না-দেখা প্রশ্ন আগে */
+    qs=shuffle(pool).sort(function(a,b){
+     return (prog.mastered[a.id]?1:0)-(prog.mastered[b.id]?1:0);
+    }).slice(0,Math.min(n,pool.length));
+   }
+  }
+  if(mode==='flash'&&!customPool)return startFlash(qs);
+  quiz={qs:qs,idx:0,right:0,wrong:0,streak:0,bestStreak:0,score:0,
+   start:Date.now(),answered:false,results:[],relNext:null,
+   timeLimit:mode==='model'?3600:0,timer:null};
+  show('quiz');
+  quiz.timer=setInterval(tickTimer,500);tickTimer();
+  renderQuestion();
+ };
+ if(customPool){begin();return;}
+ $('startBtn').disabled=true;
+ $('startBtn').textContent='⏳ প্রশ্ন লোড হচ্ছে…';
+ loadNeeded(neededKeys()).then(begin).catch(function(){
+  $('startBtn').disabled=false;
+  $('startBtn').textContent='▶️ শুরু করো';
+  $('homeMsg').textContent='⚠️ প্রশ্ন লোড হয়নি — ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করো।';
+ });
+}
+function tickTimer(){
+ if(!quiz)return;
+ var elapsed=Math.floor((Date.now()-quiz.start)/1000);
+ if(quiz.timeLimit){
+  var left=quiz.timeLimit-elapsed;
+  if(left<=0){$('qTimer').textContent='⏱️ ০:০০';return finishQuiz();}
+  $('qTimer').textContent='⏱️ '+bn(Math.floor(left/60))+':'+bn(String(left%60).padStart(2,'0'));
+ }else{
+  $('qTimer').textContent='⏱️ '+bn(Math.floor(elapsed/60))+':'+bn(String(elapsed%60).padStart(2,'0'));
+ }
+}
+function renderQuestion(){
+ var q=quiz.qs[quiz.idx];
+ quiz.answered=false;quiz.relNext=null;
+ $('qCount').textContent=bn(quiz.idx+1)+'/'+bn(quiz.qs.length);
+ $('qScore').textContent=bn(quiz.score);
+ $('qRight').textContent=bn(quiz.right);
+ $('qStreak').textContent=bn(quiz.streak);
+ $('qBar').style.width=(quiz.idx/quiz.qs.length*100)+'%';
+ $('qTag').textContent=subjName(q.subj)+' • '+q.topic;
+ $('qExam').textContent='🏫 '+q.exam;
+ $('bookmarkBtn').textContent=prog.bookmarks[q.id]?'⭐ বুকমার্ক করা':'☆ বুকমার্ক';
+ $('qText').textContent=q.q;
+ $('feedback').textContent='';
+ $('explBox').className='explbox';$('explBox').innerHTML='';
+ $('nextBtn').classList.add('hidden');
+ $('relBtn').classList.add('hidden');
+ var card=$('qCard');card.classList.remove('qcard');void card.offsetWidth;card.classList.add('qcard');
+ var box=$('qOpts');box.innerHTML='';
+ q.options.forEach(function(opt,i){
+  var b=document.createElement('button');
+  b.className='opt';
+  b.innerHTML='<span class="key">'+'কখগঘ'[i]+'</span><span>'+esc(opt)+'</span>';
+  b.onclick=function(){answer(i,b);};
+  box.appendChild(b);
+ });
+}
+function answer(i,btn){
+ if(quiz.answered)return;
+ quiz.answered=true;
+ var q=quiz.qs[quiz.idx];
+ var correct=i===q.answer;
+ quiz.results.push({q:q,chosen:i,correct:correct});
+ var opts=$('qOpts').children;
+ rememberMeta(q);
+ if(correct){
+  quiz.right++;quiz.streak++;
+  quiz.bestStreak=Math.max(quiz.bestStreak,quiz.streak);
+  quiz.score+=10+(quiz.streak>=3?5:0);
+  prog.mastered[q.id]=1;delete prog.wrong[q.id];
+ }else{
+  quiz.wrong++;quiz.streak=0;
+  prog.wrong[q.id]=1;
+ }
+ saveProg();
+ if(mode==='model'){
+  setTimeout(nextQuestion,260);
+  return;
+ }
+ for(var k=0;k<opts.length;k++){
+  opts[k].disabled=true;
+  if(k===q.answer)opts[k].classList.add('right');
+  else if(k===i)opts[k].classList.add('wrong');
+ }
+ if(correct){
+  beep(880,.12);beep(1175,.16,'sine',.08);
+  $('feedback').innerHTML='🎉 সঠিক!'+(quiz.streak>=3?' 🔥 টানা '+bn(quiz.streak)+'টি!':'');
+  $('feedback').style.color='#4ade80';
+ }else{
+  beep(240,.22,'sawtooth');
+  $('feedback').innerHTML='❌ ভুল। সঠিক উত্তর: <b>'+'কখগঘ'[q.answer]+') '+esc(q.options[q.answer])+'</b>';
+  $('feedback').style.color='#fca5a5';
+ }
+ $('qScore').textContent=bn(quiz.score);
+ $('qRight').textContent=bn(quiz.right);
+ $('qStreak').textContent=bn(quiz.streak);
+ if(q.expl){
+  $('explBox').innerHTML='<b>💡 ব্যাখ্যা:</b> '+esc(q.expl);
+  $('explBox').classList.add('show');
+ }
+ /* সম্পর্কিত প্রশ্ন থাকলে পরের প্রশ্ন হিসেবে যোগের সুযোগ */
+ if(q.rel&&loaded[q.subj]){
+  var inQuiz={};quiz.qs.forEach(function(x){inQuiz[x.id]=1;});
+  var rel=loaded[q.subj].filter(function(x){
+   return x.id!==q.id&&x.rel===q.rel&&!inQuiz[x.id];
   });
-  document.getElementById('installX').addEventListener('click',()=>{
-    bar.classList.remove('show');
-    try{localStorage.setItem('ntrcaInstallDismissed',Date.now())}catch(e){}
+  if(rel.length){
+   quiz.relNext=rel[0];
+   $('relBtn').textContent='🔗 সম্পর্কিত প্রশ্ন দাও ('+bn(rel.length)+'টি আছে)';
+   $('relBtn').classList.remove('hidden');
+  }
+ }
+ $('nextBtn').classList.remove('hidden');
+ $('nextBtn').textContent=quiz.idx+1>=quiz.qs.length?'ফলাফল দেখো 🏆':'পরের প্রশ্ন ➜';
+}
+function nextQuestion(){
+ quiz.idx++;
+ if(quiz.idx>=quiz.qs.length)finishQuiz();
+ else renderQuestion();
+}
+$('nextBtn').onclick=nextQuestion;
+$('relBtn').onclick=function(){
+ if(quiz.relNext)quiz.qs.splice(quiz.idx+1,0,quiz.relNext);
+ nextQuestion();
+};
+$('bookmarkBtn').onclick=function(){
+ var q=quiz.qs[quiz.idx];
+ rememberMeta(q);
+ if(prog.bookmarks[q.id])delete prog.bookmarks[q.id];
+ else prog.bookmarks[q.id]=1;
+ saveProg();beep(990,.1);
+ this.textContent=prog.bookmarks[q.id]?'⭐ বুকমার্ক করা':'☆ বুকমার্ক';
+};
+$('quitBtn').onclick=function(){clearInterval(quiz&&quiz.timer);renderHome();show('home');};
+document.addEventListener('keydown',function(e){
+ if($('quiz').classList.contains('hidden')||!quiz)return;
+ var map={'1':0,'2':1,'3':2,'4':3};
+ if(map[e.key]!==undefined&&!quiz.answered){
+  var btn=$('qOpts').children[map[e.key]];
+  if(btn)answer(map[e.key],btn);
+ }
+ if(e.key==='Enter'&&quiz.answered&&mode!=='model')nextQuestion();
+});
+function finishQuiz(){
+ clearInterval(quiz.timer);
+ var total=quiz.qs.length;
+ var answered=quiz.results.length;
+ var skipped=total-answered;
+ var marks=quiz.right-quiz.wrong*0.25;
+ var pct=total?Math.round((mode==='model'?Math.max(marks,0):quiz.right)/total*100):0;
+ var secs=Math.floor((Date.now()-quiz.start)/1000);
+ $('resRing').textContent=bn(pct)+'%';
+ $('resRing').style.background='conic-gradient(#f5d67b '+(pct*3.6)+'deg, rgba(255,255,255,.13) 0deg)';
+ $('resRing').style.boxShadow='inset 0 0 0 14px #141033';
+ $('resTitle').textContent=pct>=90?'🏆 অসাধারণ! শিক্ষক হওয়ার পথে এগিয়ে':
+  pct>=75?'🎉 খুব ভালো! আরেকটু হলেই সেরা':
+  pct>=50?'💪 ভালো হচ্ছে, অনুশীলন চালিয়ে যাও':'📚 হাল ছেড়ো না — মুখস্থ কার্ডে পড়ো';
+ $('resRight').textContent=bn(quiz.right);
+ $('resWrong').textContent=bn(quiz.wrong);
+ $('resTime').textContent=bn(Math.floor(secs/60))+':'+bn(String(secs%60).padStart(2,'0'));
+ $('resMsg').innerHTML=(mode==='model'
+   ?'🏆 নম্বর (নেগেটিভসহ): <b>'+bnDec(marks)+' / '+bn(total)+'</b>'+
+    (skipped?' • ⏭️ বাদ '+bn(skipped)+'টি':'')+'<br>'
+   :'⭐ স্কোর '+bn(quiz.score)+' • 🔥 সেরা টানা সঠিক '+bn(quiz.bestStreak)+'<br>')+
+  '🎯 মোট আয়ত্ত এখন '+bn(masteryPct())+'% ('+bn(Object.keys(prog.mastered).length)+'/১০,০০০)';
+ var wrongs=quiz.results.filter(function(r){return !r.correct;});
+ var rb=$('reviewBox');rb.innerHTML='';
+ if(wrongs.length){
+  rb.innerHTML='<h3 style="margin:8px 0 10px;font-family:\'Baloo Da 2\',sans-serif">❌ ভুলগুলো দেখে নাও ('+bn(wrongs.length)+'টি)</h3>';
+  wrongs.forEach(function(r){
+   var d=document.createElement('div');d.className='revitem';
+   d.innerHTML='<b>'+esc(r.q.q)+'</b><br><span class="no">তোমার উত্তর: '+'কখগঘ'[r.chosen]+') '+esc(r.q.options[r.chosen])+
+    '</span><br><span class="ok">সঠিক: '+'কখগঘ'[r.q.answer]+') '+esc(r.q.options[r.q.answer])+'</span>'+
+    (r.q.expl?'<br><span style="color:#7dd3fc">💡 '+esc(r.q.expl)+'</span>':'')+
+    '<br><small>'+esc(subjName(r.q.subj))+' • '+esc(r.q.topic)+' • 🏫 '+esc(r.q.exam)+'</small>';
+   rb.appendChild(d);
   });
-  window.addEventListener('appinstalled',()=>bar.classList.remove('show'));
+ }
+ $('retryWrongBtn').classList.toggle('hidden',!wrongs.length);
+ $('retryWrongBtn').onclick=function(){
+  startQuiz(wrongs.map(function(r){return r.q;}));
+ };
+ show('result');
+ if(pct>=70)confetti();
+ beep(784,.2,'triangle');beep(1047,.26,'triangle',.12);
+}
+$('againBtn').onclick=function(){startQuiz();};
+$('shareBtn').onclick=function(){
+ var total=quiz.qs.length;
+ var marks=quiz.right-quiz.wrong*0.25;
+ var pct=total?Math.round((mode==='model'?Math.max(marks,0):quiz.right)/total*100):0;
+ var text='🎓 NTRCA কুইজে আমি '+bn(quiz.right)+'/'+bn(total)+' ('+bn(pct)+'%) পেয়েছি! 🎯 মোট আয়ত্ত '+bn(masteryPct())+'%\nhttps://md-abdullah-dev.github.io/ntrca/';
+ if(navigator.share)navigator.share({title:'NTRCA কুইজ',text:text}).catch(function(){});
+ else if(navigator.clipboard)navigator.clipboard.writeText(text).then(function(){
+  $('shareBtn').textContent='✅ কপি হয়েছে — বন্ধুদের পাঠাও!';
+ });
+};
+$('resHomeBtn').onclick=function(){renderHome();show('home');};
+
+/* ===== মুখস্থ ফ্ল্যাশকার্ড ===== */
+var flash=null;
+function startFlash(qs){
+ flash={qs:qs.slice(),idx:0,know:0,again:0,flipped:false};
+ show('flash');renderFlash();
+}
+function renderFlash(){
+ if(flash.idx>=flash.qs.length){
+  $('fCount').textContent='শেষ';
+  $('fKnow').textContent=bn(flash.know);
+  $('fAgain').textContent=bn(flash.again);
+  $('fBar').style.width='100%';
+  $('fQ').textContent='🎉 এই রাউন্ড শেষ! জানি '+bn(flash.know)+'টি, আবার দেখতে হবে '+bn(flash.again)+'টি।';
+  $('fTag').textContent='মুখস্থ কার্ড';
+  $('flashCard').classList.remove('flipped');
+  confetti();return;
+ }
+ var q=flash.qs[flash.idx];
+ flash.flipped=false;
+ $('flashCard').classList.remove('flipped');
+ $('fCount').textContent=bn(flash.idx+1)+'/'+bn(flash.qs.length);
+ $('fKnow').textContent=bn(flash.know);
+ $('fAgain').textContent=bn(flash.again);
+ $('fBar').style.width=(flash.idx/flash.qs.length*100)+'%';
+ $('fTag').textContent=subjName(q.subj)+' • '+q.topic+' • 🏫 '+q.exam;
+ $('fQ').textContent=q.q;
+ $('fA').textContent='কখগঘ'[q.answer]+') '+q.options[q.answer];
+ $('fOpts').textContent=q.options.map(function(o,i){return 'কখগঘ'[i]+') '+o;}).join('  •  ');
+ $('fExpl').textContent=q.expl?'💡 '+q.expl:'';
+}
+$('flashCard').onclick=function(){
+ flash.flipped=!flash.flipped;
+ $('flashCard').classList.toggle('flipped',flash.flipped);
+ beep(660,.08,'triangle');
+};
+$('fKnowBtn').onclick=function(){
+ if(flash.idx>=flash.qs.length)return;
+ var q=flash.qs[flash.idx];
+ rememberMeta(q);
+ prog.mastered[q.id]=1;delete prog.wrong[q.id];saveProg();
+ flash.know++;flash.idx++;beep(880,.12);renderFlash();
+};
+$('fAgainBtn').onclick=function(){
+ if(flash.idx>=flash.qs.length)return;
+ var q=flash.qs[flash.idx];
+ rememberMeta(q);
+ prog.wrong[q.id]=1;saveProg();
+ flash.again++;
+ flash.qs.push(q); /* আবার শেষে আসবে */
+ flash.idx++;beep(330,.14,'triangle');renderFlash();
+};
+$('fQuitBtn').onclick=function(){renderHome();show('home');};
+$('startBtn').onclick=function(){startQuiz();};
+renderHome();
+</script>
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}
+(function(){
+ var deferred=null,bar=document.getElementById('installBar');
+ var snooze=+localStorage.getItem('ntrcaInstallSnooze')||0;
+ window.addEventListener('beforeinstallprompt',function(e){
+  e.preventDefault();deferred=e;
+  if(Date.now()>snooze&&!window.matchMedia('(display-mode: standalone)').matches)bar.style.display='flex';
+ });
+ document.getElementById('installBtn').onclick=function(){
+  if(!deferred)return;deferred.prompt();
+  deferred.userChoice.then(function(){bar.style.display='none';deferred=null;});
+ };
+ document.getElementById('installClose').onclick=function(){
+  bar.style.display='none';
+  localStorage.setItem('ntrcaInstallSnooze',Date.now()+7*24*3600*1000);
+ };
+ window.addEventListener('appinstalled',function(){bar.style.display='none';});
 })();
 </script>
-</body>
-</html>
+</body></html>
