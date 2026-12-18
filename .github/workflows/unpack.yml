@@ -1,0 +1,21 @@
+name: Unpack website
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack website files
+        run: |
+          unzip -o NTRCA-Quiz-Website.zip
+          rm NTRCA-Quiz-Website.zip
+          rm -f .github/workflows/unpack.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+          grep -n VERSION sw.js | head
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add series links to SSC and BCS quiz sites"
+          git push
