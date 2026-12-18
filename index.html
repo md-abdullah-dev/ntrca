@@ -139,6 +139,20 @@ footer{text-align:center;opacity:.72;font-size:13px;position:relative;z-index:1}
 .face{overflow-y:auto}
 .face.back{justify-content:flex-start}
 #relBtn{margin-bottom:10px}
+
+/* কুইজ সিরিজ নেভিগেশন */
+.seriesgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.serieslink{display:block;border:1.5px solid rgba(196,181,253,.45);background:rgba(255,255,255,.06);color:#fff;border-radius:19px;
+ padding:11px 4px;font-family:inherit;text-align:center;text-decoration:none;transition:all .18s}
+a.serieslink:hover{transform:translateY(-3px);background:rgba(196,181,253,.16)}
+.serieslink.on{border-color:#f5d67b;background:linear-gradient(160deg,rgba(212,175,55,.3),rgba(124,58,237,.3));
+ box-shadow:0 14px 32px rgba(212,175,55,.3)}
+.serieslink .emo{font-size:23px;display:block;margin-bottom:3px}
+.serieslink b{font-size:13.5px;display:block;line-height:1.3}
+.serieslink small{opacity:.85;font-size:10.5px;line-height:1.35;display:block;margin-top:2px}
+.serieslink .here{display:inline-block;margin-top:6px;font-size:10px;font-weight:800;color:#1c1607;
+ background:linear-gradient(95deg,#b8860b,#f9e7b2,#d4af37);padding:2px 9px;border-radius:999px}
+@media(max-width:640px){.serieslink b{font-size:12.5px}.serieslink small{font-size:10px}}
 </style>
 <link rel="manifest" href="manifest.json">
 <meta name="mobile-web-app-capable" content="yes">
@@ -254,6 +268,12 @@ footer{text-align:center;opacity:.72;font-size:13px;position:relative;z-index:1}
    <button class="btn secondary" id="shareBtn" style="margin-top:10px">📤 ফলাফল শেয়ার করো</button>
   </div>
  </div>
+ <!-- কুইজ সিরিজ -->
+ <div class="card"><h2>🔗 আরও কুইজ</h2><div class="seriesgrid">
+    <a class="serieslink" href="https://md-abdullah-dev.github.io/ssc-quiz/"><span class="emo">📚</span><b>SSC কুইজ</b><small>বাংলা ২য় পত্র · ১,৩৮০ MCQ</small></a>
+    <a class="serieslink" href="https://md-abdullah-dev.github.io/bcs-quiz/"><span class="emo">🏆</span><b>BCS কুইজ</b><small>প্রিলিমিনারি · ৪,০৫৮ MCQ</small></a>
+    <span class="serieslink on" aria-current="page"><span class="emo">🎓</span><b>NTRCA কুইজ</b><small>শিক্ষক নিবন্ধন · ১০,০০০ MCQ</small><span class="here">এখন এখানে আছো</span></span>
+ </div></div>
  <footer>NTRCA কুইজ • মোঃ আব্দুল্লাহ</footer>
 </div>
 <div id="installBar" style="display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:99;
