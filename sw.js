@@ -1,5 +1,5 @@
 // NTRCA কুইজ — Service Worker
-const VERSION = 'ntrca-quiz-v3';
+const VERSION = 'ntrca-quiz-v4';
 const SHELL_CACHE = VERSION + '-shell';
 const DATA_CACHE = VERSION + '-data';
 const SHELL = ['./','./index.html','./manifest.json','./data/meta.json',
